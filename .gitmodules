@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/raubreywhite/raubreywhite.r-universe.dev
 	branch = HEAD
+[submodule "checkit"]
+	path = checkit
+	url = https://github.com/raubreywhite/checkit
 [submodule "cohort"]
 	path = cohort
 	url = https://github.com/raubreywhite/cohort
