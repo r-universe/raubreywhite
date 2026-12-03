@@ -17,3 +17,6 @@
 [submodule "plnr"]
 	path = plnr
 	url = https://github.com/raubreywhite/plnr
+[submodule "writeit"]
+	path = writeit
+	url = https://github.com/raubreywhite/writeit
